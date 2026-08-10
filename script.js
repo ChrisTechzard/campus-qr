@@ -53,57 +53,69 @@ const scan = setInterval(() => {
 
             statusText.textContent = "DIAGNOSTIC COMPLETE";
 
-            result.innerHTML = `
-                <div class="result-box">
+result.innerHTML = `
+    <div class="result-box">
 
-                    <div class="result-icon">
-                        👀
-                    </div>
+        <div class="result-icon">
+            👀
+        </div>
 
-                    <h2>CURIOUS HUMAN DETECTED</h2>
+        <h2>CURIOUS HUMAN DETECTED</h2>
 
-                    <p>
-                        You scanned the QR code...
-                    </p>
+        <p>
+            You scanned the QR code...
+        </p>
 
-                    <p>
-                        You waited for the scan...
-                    </p>
+        <p>
+            You waited for the diagnostic...
+        </p>
 
-                    <p>
-                        And you actually thought something
-                        was happening. 😂
-                    </p>
+        <div class="gotcha">
+            😂 GOTCHA!
+        </div>
 
-                    <div class="gotcha">
-                        😂 GOTCHA!
-                    </div>
+        <p class="safe">
+            Your device is completely fine.
+        </p>
 
-                    <p class="safe">
-                        Don't worry. Your device is completely fine.
-                    </p>
+        <div class="final-message">
+            <h3>WAIT... ONE LAST THING 👀</h3>
 
-                   <div class="social-buttons">
+            <p>
+                Since you came this far,
+                you might as well check out
+                Chris Techzard.
+            </p>
+        </div>
 
-    <a
-        href="https://www.tiktok.com/@chris.techzard"
-        class="follow-button"
-        target="_blank"
-    >
-        🎵 Follow on TikTok
-    </a>
+        <div class="social-buttons">
 
-    <a
-        href="https://www.youtube.com/@Techzardhub"
-        class="follow-button youtube-button"
-        target="_blank"
-    >
-        ▶️ Subscribe on YouTube
-    </a>
+            <a
+                href="https://www.tiktok.com/@chris.techzard"
+                class="follow-button"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                🎵 Follow on TikTok
+            </a>
 
-</div>
-                </div>
-            `;
+            <a
+                href="https://www.youtube.com/@Techzardhub"
+                class="follow-button youtube-button"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                ▶️ Subscribe on YouTube
+            </a>
+
+        </div>
+
+        <p class="exit-note">
+            You survived the scan. 😂
+        </p>
+
+    </div>
+`;
 
         }, 1000);
     }
